@@ -1,0 +1,17 @@
+@import url('./style.css');
+@import url('./responsividade.css');
+
+.card.oferta .card-img{
+  display: flex ;
+  align-items: baseline;
+  overflow: hidden;
+}
+
+.card.oferta .card-img::after{
+  content: 'OFERTA';
+  background-color: orangered;
+  padding: 10px 20px;
+  font-weight: bolder;
+  width: 100%;
+  text-align: center;
+}
